@@ -1,5 +1,7 @@
 The following code will be available by default when installing the script (without comments).
 ```
+let toledo = new Toledo();
+
 // Wait for courses to load
 toledo.onCoursesLoaded(() => {
     let coursePimper = new CoursePimper();

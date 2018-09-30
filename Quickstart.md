@@ -3,6 +3,7 @@ The following code will be available by default when installing the script (with
 // Wait for courses to load
 toledo.onCoursesLoaded(() => {
     let coursePimper = new CoursePimper();
+    coursePimper.update();
     
     // Wait for course settings to load
     toledo.onCourseSettingsLoaded(() => {

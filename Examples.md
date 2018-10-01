@@ -55,3 +55,11 @@ toledo.onCoursesLoaded(() => {
     });
 });
 ```
+## Random cats
+Random cats. Every time you refresh the page!
+```
+toledo.onCoursesLoaded(() => {
+    let coursePimper = new CoursePimper();
+    coursePimper.catify();
+});
+```

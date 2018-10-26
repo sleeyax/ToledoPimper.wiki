@@ -63,3 +63,10 @@ toledo.onCoursesLoaded(() => {
     coursePimper.catify();
 });
 ```
+## Display current time in side-panel
+```
+toledo.onCoursesLoaded(() => {
+    let clock = new Clock();
+    clock.insert();
+});
+```

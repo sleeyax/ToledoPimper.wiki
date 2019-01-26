@@ -1,2 +1,0 @@
-# Instructions
-First of all make sure you have a userscript manager installed. I prefer to use [Violentmonkey](https://addons.mozilla.org/en-US/firefox/addon/violentmonkey/) on firefox but [Tampermonkey](https://tampermonkey.net/), [Greasemonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/) or something else is also fine. Then just download the zip and make sure your script manager installs everything by pointing it to `ToledoPimper.user.js`.

@@ -32,41 +32,12 @@ toledo.onCoursesLoaded(() => {
 });
 ```
 NOTE: Cover images or titles are _not stored locally_ when using this method!
-## Sleeyax's setup
-The following code will load all stored course cover images, add all graphical controls and then overwrite the title of a single course.
-```
-toledo.onCoursesLoaded(() => {
-    let coursePimper = new CoursePimper();
 
-    coursePimper.update([
-        {
-            "course": "French",
-            "title" : "Je ne comprend pas"
-        }
-    ]);
-
-    toledo.onCourseSettingsLoaded(() => {
-        coursePimper.insertControl();
-    });
-
-    let pimper = new Pimper();
-    pimper.insertSettingsMenu(function(elemToAppend) {
-        coursePimper.updatePimperSettingsMenu(elemToAppend);
-    });
-});
-```
 ## Random cats
 Random cats. Every time you refresh the page!
 ```
 toledo.onCoursesLoaded(() => {
     let coursePimper = new CoursePimper();
     coursePimper.catify();
-});
-```
-## Display current time in side-panel
-```
-toledo.onCoursesLoaded(() => {
-    let clock = new Clock();
-    clock.insert();
 });
 ```
